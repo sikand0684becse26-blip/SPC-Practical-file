@@ -1,8 +1,8 @@
-#include <stdio.h>      // header file for printf()
-int main(void)      // execution of the program starts here
+#include <stdio.h>      
+int main(void)      
 {
-   // printing the message on the screen
+   
    printf("Hello, C!\n");
 
-   return 0;      // program ended successfully
+   return 0;      
 }
